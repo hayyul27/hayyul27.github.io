@@ -5,7 +5,7 @@
       <stop offset="1" stop-color="#0b2a4a"/>
     </linearGradient>
     <radialGradient id="glow" cx="50%" cy="50%" r="50%">
-      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.35"/>
+      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.30"/>
       <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
@@ -15,62 +15,84 @@
 
   <rect width="1600" height="600" fill="url(#bg)"/>
   <rect width="1600" height="600" fill="url(#grid)"/>
-  <circle cx="800" cy="300" r="330" fill="url(#glow)"/>
+  <circle cx="1150" cy="230" r="320" fill="url(#glow)"/>
 
-  <g stroke="#00e5ff" stroke-width="2" stroke-opacity="0.55" fill="none">
-    <line x1="800" y1="300" x2="420" y2="150"/>
-    <line x1="800" y1="300" x2="420" y2="450"/>
-    <line x1="800" y1="300" x2="1180" y2="150"/>
-    <line x1="800" y1="300" x2="1180" y2="450"/>
-    <line x1="800" y1="300" x2="200" y2="300"/>
-    <line x1="800" y1="300" x2="1400" y2="300"/>
+  <g stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.25" fill="none">
+    <line x1="120" y1="150" x2="300" y2="260"/>
+    <line x1="300" y1="260" x2="520" y2="180"/>
+    <line x1="300" y1="260" x2="480" y2="410"/>
+    <line x1="520" y1="180" x2="700" y2="250"/>
+    <line x1="480" y1="410" x2="680" y2="440"/>
+  </g>
+  <g fill="#0a192f" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="2">
+    <circle cx="120" cy="150" r="8"/>
+    <circle cx="300" cy="260" r="12"/>
+    <circle cx="520" cy="180" r="9"/>
+    <circle cx="480" cy="410" r="9"/>
+    <circle cx="700" cy="250" r="7"/>
+    <circle cx="680" cy="440" r="7"/>
   </g>
 
-  <g stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.35" fill="none">
-    <line x1="420" y1="150" x2="220" y2="80"/>
-    <line x1="420" y1="450" x2="220" y2="520"/>
-    <line x1="1180" y1="150" x2="1380" y2="80"/>
-    <line x1="1180" y1="450" x2="1380" y2="520"/>
-    <line x1="200" y1="300" x2="80" y2="380"/>
-    <line x1="1400" y1="300" x2="1520" y2="220"/>
+  <rect x="780" y="316" width="740" height="12" fill="#12304f"/>
+  <rect x="780" y="328" width="740" height="272" fill="#0a1b30"/>
+
+  <rect x="1140" y="290" width="20" height="24" fill="#12304f"/>
+  <rect x="1112" y="312" width="76" height="6" rx="3" fill="#12304f"/>
+  <rect x="907" y="290" width="14" height="20" fill="#12304f"/>
+  <rect x="885" y="308" width="58" height="6" rx="3" fill="#12304f"/>
+  <rect x="1377" y="290" width="14" height="20" fill="#12304f"/>
+  <rect x="1355" y="308" width="58" height="6" rx="3" fill="#12304f"/>
+
+  <rect x="820" y="175" width="190" height="115" rx="8" fill="#0a1628" stroke="#00e5ff" stroke-width="2"/>
+  <g>
+    <rect x="830" y="190" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="874" y="190" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="918" y="190" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="962" y="190" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="830" y="218" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="874" y="218" width="36" height="22" rx="3" fill="#ffb020"/>
+    <rect x="918" y="218" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="962" y="218" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="830" y="246" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="874" y="246" width="36" height="22" rx="3" fill="#00c37a"/>
+    <rect x="918" y="246" width="36" height="22" rx="3" fill="#ff4d4f">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="962" y="246" width="36" height="22" rx="3" fill="#00c37a"/>
   </g>
 
-  <g fill="#0a192f" stroke="#00e5ff" stroke-width="3">
-    <circle cx="420" cy="150" r="16"/>
-    <circle cx="420" cy="450" r="16"/>
-    <circle cx="1180" cy="150" r="16"/>
-    <circle cx="1180" cy="450" r="16"/>
-    <circle cx="200" cy="300" r="16"/>
-    <circle cx="1400" cy="300" r="16"/>
+  <rect x="1030" y="150" width="240" height="140" rx="8" fill="#0a1628" stroke="#00e5ff" stroke-width="2"/>
+  <rect x="1038" y="158" width="224" height="12" rx="3" fill="#12304f"/>
+  <circle cx="1048" cy="164" r="3" fill="#ff4d4f"/>
+  <circle cx="1058" cy="164" r="3" fill="#ffb020"/>
+  <circle cx="1068" cy="164" r="3" fill="#00c37a"/>
+  <g stroke="#00e5ff" stroke-opacity="0.15">
+    <line x1="1042" y1="200" x2="1258" y2="200"/>
+    <line x1="1042" y1="225" x2="1258" y2="225"/>
+    <line x1="1042" y1="250" x2="1258" y2="250"/>
   </g>
+  <polyline points="1042,268 1070,252 1098,260 1126,226 1154,240 1182,206 1210,224 1238,196 1258,212" fill="none" stroke="#00ff9c" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="1196" y="176" width="60" height="14" rx="3" fill="#ff4d4f">
+    <animate attributeName="opacity" values="1;0.2;1" dur="1.4s" repeatCount="indefinite"/>
+  </rect>
 
-  <g fill="#0a192f" stroke="#00e5ff" stroke-width="2" stroke-opacity="0.6">
-    <circle cx="220" cy="80" r="8"/>
-    <circle cx="220" cy="520" r="8"/>
-    <circle cx="1380" cy="80" r="8"/>
-    <circle cx="1380" cy="520" r="8"/>
-    <circle cx="80" cy="380" r="8"/>
-    <circle cx="1520" cy="220" r="8"/>
+  <rect x="1290" y="175" width="190" height="115" rx="8" fill="#0a1628" stroke="#00e5ff" stroke-width="2"/>
+  <g fill="#00ff9c" opacity="0.85">
+    <rect x="1302" y="190" width="100" height="5" rx="2"/>
+    <rect x="1302" y="203" width="140" height="5" rx="2"/>
+    <rect x="1302" y="216" width="80" height="5" rx="2"/>
+    <rect x="1302" y="229" width="120" height="5" rx="2"/>
+    <rect x="1302" y="242" width="60" height="5" rx="2"/>
   </g>
+  <rect x="1368" y="242" width="9" height="5" fill="#00ff9c">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
 
-  <circle cx="800" cy="300" r="40" fill="#0a192f" stroke="#00e5ff" stroke-width="4"/>
-  <circle cx="800" cy="300" r="56" fill="none" stroke="#00e5ff" stroke-opacity="0.35" stroke-width="2"/>
-  <circle cx="800" cy="300" r="14" fill="#00ff9c"/>
-
-  <g fill="#00ff9c">
-    <circle cx="800" cy="300" r="5">
-      <animate attributeName="cx" values="800;420" dur="3s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="300;150" dur="3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="800" cy="300" r="5">
-      <animate attributeName="cx" values="800;1180" dur="3.6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="300;450" dur="3.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="800" cy="300" r="5">
-      <animate attributeName="cx" values="800;200" dur="4.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="800" cy="300" r="5">
-      <animate attributeName="cx" values="800;1400" dur="4.8s" repeatCount="indefinite"/>
-    </circle>
-  </g>
+  <rect x="1095" y="425" width="110" height="90" rx="28" fill="#17385c"/>
+  <path d="M1068 520 Q1068 396 1150 390 Q1232 396 1232 520 Z" fill="#1f6feb"/>
+  <rect x="1139" y="368" width="22" height="26" rx="8" fill="#c68e6a"/>
+  <circle cx="1150" cy="346" r="31" fill="#2b1d14"/>
+  <path d="M1117 346 A33 33 0 0 1 1183 346" fill="none" stroke="#00e5ff" stroke-width="5" stroke-linecap="round"/>
+  <rect x="1109" y="336" width="11" height="26" rx="5" fill="#00e5ff"/>
+  <rect x="1180" y="336" width="11" height="26" rx="5" fill="#00e5ff"/>
 </svg>
