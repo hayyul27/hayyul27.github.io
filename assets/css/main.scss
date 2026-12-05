@@ -16,3 +16,13 @@ h1, h2, h3, .site-title, .page__title {
 a {
   color: #00e5ff;
 }
+
+.page__hero--overlay {
+  padding: 5em 0;
+}
+
+@media (min-width: 1024px) {
+  .page__hero--overlay {
+    padding: 9em 0;
+  }
+}
