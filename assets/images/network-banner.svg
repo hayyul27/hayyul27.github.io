@@ -17,20 +17,64 @@
   <rect width="1600" height="600" fill="url(#grid)"/>
   <circle cx="1150" cy="230" r="320" fill="url(#glow)"/>
 
-  <g stroke="#00e5ff" stroke-width="1.5" stroke-opacity="0.25" fill="none">
-    <line x1="120" y1="150" x2="300" y2="260"/>
-    <line x1="300" y1="260" x2="520" y2="180"/>
-    <line x1="300" y1="260" x2="480" y2="410"/>
-    <line x1="520" y1="180" x2="700" y2="250"/>
-    <line x1="480" y1="410" x2="680" y2="440"/>
+  <g stroke="#00e5ff" stroke-width="1.8" stroke-opacity="0.45" fill="none" stroke-dasharray="6 8">
+    <line x1="120" y1="150" x2="300" y2="260">
+      <animate attributeName="stroke-dashoffset" values="0;-28" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="300" y1="260" x2="520" y2="180">
+      <animate attributeName="stroke-dashoffset" values="0;-28" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="300" y1="260" x2="480" y2="410">
+      <animate attributeName="stroke-dashoffset" values="0;-28" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="520" y1="180" x2="700" y2="250">
+      <animate attributeName="stroke-dashoffset" values="0;-28" dur="1.6s" repeatCount="indefinite"/>
+    </line>
+    <line x1="480" y1="410" x2="680" y2="440">
+      <animate attributeName="stroke-dashoffset" values="0;-28" dur="1.6s" repeatCount="indefinite"/>
+    </line>
   </g>
-  <g fill="#0a192f" stroke="#00e5ff" stroke-opacity="0.45" stroke-width="2">
+
+  <g fill="#0a192f" stroke="#00e5ff" stroke-opacity="0.7" stroke-width="2">
     <circle cx="120" cy="150" r="8"/>
     <circle cx="300" cy="260" r="12"/>
     <circle cx="520" cy="180" r="9"/>
     <circle cx="480" cy="410" r="9"/>
     <circle cx="700" cy="250" r="7"/>
     <circle cx="680" cy="440" r="7"/>
+  </g>
+
+  <g fill="none" stroke="#00ff9c" stroke-width="2">
+    <circle cx="300" cy="260" r="12">
+      <animate attributeName="r" values="12;36" dur="2.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="520" cy="180" r="9">
+      <animate attributeName="r" values="9;28" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2.2s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="480" cy="410" r="9">
+      <animate attributeName="r" values="9;28" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0" dur="2.2s" begin="1.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g fill="#00ff9c">
+    <circle r="4.5">
+      <animateMotion dur="2.4s" repeatCount="indefinite" path="M120,150 L300,260"/>
+    </circle>
+    <circle r="4.5">
+      <animateMotion dur="2.8s" begin="0.5s" repeatCount="indefinite" path="M300,260 L520,180"/>
+    </circle>
+    <circle r="4.5">
+      <animateMotion dur="3.2s" begin="1s" repeatCount="indefinite" path="M300,260 L480,410"/>
+    </circle>
+    <circle r="4.5">
+      <animateMotion dur="2.2s" begin="1.5s" repeatCount="indefinite" path="M520,180 L700,250"/>
+    </circle>
+    <circle r="4.5">
+      <animateMotion dur="2.6s" begin="2s" repeatCount="indefinite" path="M480,410 L680,440"/>
+    </circle>
   </g>
 
   <rect x="780" y="316" width="740" height="12" fill="#12304f"/>
