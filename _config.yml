@@ -1,5 +1,5 @@
-title: "Jurnal Magang - Hayyul Arzyil"
-description: "Catatan mingguan magang di bidang Network Operation Centre (NOC)"
+title: "Jurnal Magang - NAMA KAMU"
+description: "Catatan mingguan magang di bidang network monitoring"
 
 remote_theme: "mmistakes/minimal-mistakes@4.28.0"
 minimal_mistakes_skin: "dark"
@@ -7,16 +7,3 @@ minimal_mistakes_skin: "dark"
 plugins:
   - jekyll-remote-theme
   - jekyll-include-cache
-
-author:
-  name: "Hayyul Arzyil
-  bio: "Catatan magang di bidang Network Operation Centre (NOC)"
-
-defaults:
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
