@@ -18,7 +18,7 @@ feature_row:
     alt: "Winbox"
     title: "Winbox"
     excerpt: "Konfigurasi router MikroTik dan penandaan data migrasi."
-  - image_path: /assets/images/tools/spreadsheet.png
+  - image_path: /assets/images/tools/spreedsheet.png
     alt: "Spreadsheet"
     title: "Spreadsheet"
     excerpt: "Laporan harian dan rekapan gangguan."
